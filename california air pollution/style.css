@@ -1,4 +1,4 @@
-/* Main page style */
+/* Main website */
 body {
 margin: 0;
 font-family: Arial, sans-serif;
@@ -25,7 +25,7 @@ font-size: 22px;
 
 .links {
 display: flex;
-gap: 15px;
+gap: 18px;
 flex-wrap: wrap;
 }
 
@@ -63,18 +63,19 @@ margin-top: 25px;
 line-height: 1.8;
 }
 
-/* Main sections */
+/* Website sections */
 section {
 padding: 35px 8%;
 max-width: 1100px;
 margin: auto;
-scroll-margin-top: 30px;
+scroll-margin-top: 25px;
 }
 
 section h2 {
 color: #244b35;
 border-bottom: 2px solid #b8d4b8;
 padding-bottom: 8px;
+margin-bottom: 20px;
 }
 
 section h3 {
@@ -88,6 +89,7 @@ display: grid;
 grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 gap: 18px;
 margin-top: 20px;
+margin-bottom: 20px;
 }
 
 .card {
@@ -99,9 +101,10 @@ border: 1px solid #d5e2d5;
 
 .card h3 {
 margin-top: 0;
+color: #386b49;
 }
 
-/* Links */
+/* Website links */
 section a {
 color: #28633e;
 font-weight: bold;
@@ -116,7 +119,12 @@ padding: 20px;
 margin-top: 30px;
 }
 
-/* Smaller screens */
+/* Smooth scrolling */
+html {
+scroll-behavior: smooth;
+}
+
+/* Mobile screen adjustments */
 @media (max-width: 700px) {
 nav {
 flex-direction: column;
@@ -135,3 +143,4 @@ section {
 padding: 25px 6%;
 }
 }
+
