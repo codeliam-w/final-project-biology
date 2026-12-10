@@ -1,15 +1,17 @@
+/* Main page style */
 body {
 margin: 0;
 font-family: Arial, sans-serif;
 background-color: #f4f7f3;
-color: #26352c;
+color: #333;
 line-height: 1.6;
 }
 
+/* Navigation bar */
 nav {
 background-color: #244b35;
 color: white;
-padding: 15px;
+padding: 15px 25px;
 display: flex;
 justify-content: space-between;
 align-items: center;
@@ -18,23 +20,27 @@ flex-wrap: wrap;
 
 nav h2 {
 margin: 5px;
+font-size: 22px;
 }
 
 .links {
 display: flex;
-flex-wrap: wrap;
 gap: 15px;
+flex-wrap: wrap;
 }
 
 .links a {
 color: white;
 text-decoration: none;
+font-size: 14px;
 }
 
 .links a:hover {
 color: #b8e0b8;
+text-decoration: underline;
 }
 
+/* Home page */
 header {
 background-color: #dcebdc;
 text-align: center;
@@ -44,6 +50,7 @@ padding: 65px 20px;
 header h1 {
 color: #244b35;
 font-size: 42px;
+margin-bottom: 10px;
 }
 
 header p {
@@ -56,10 +63,12 @@ margin-top: 25px;
 line-height: 1.8;
 }
 
+/* Main sections */
 section {
 padding: 35px 8%;
 max-width: 1100px;
 margin: auto;
+scroll-margin-top: 30px;
 }
 
 section h2 {
@@ -68,11 +77,12 @@ border-bottom: 2px solid #b8d4b8;
 padding-bottom: 8px;
 }
 
-h3 {
+section h3 {
 color: #386b49;
 margin-top: 25px;
 }
 
+/* Information cards */
 .cards {
 display: grid;
 grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -91,14 +101,13 @@ border: 1px solid #d5e2d5;
 margin-top: 0;
 }
 
-a {
-color: #28633e;
-}
-
+/* Links */
 section a {
+color: #28633e;
 font-weight: bold;
 }
 
+/* Footer */
 footer {
 background-color: #244b35;
 color: white;
@@ -107,9 +116,11 @@ padding: 20px;
 margin-top: 30px;
 }
 
+/* Smaller screens */
 @media (max-width: 700px) {
 nav {
 flex-direction: column;
+gap: 10px;
 }
 
 .links {
@@ -118,5 +129,9 @@ justify-content: center;
 
 header h1 {
 font-size: 32px;
+}
+
+section {
+padding: 25px 6%;
 }
 }
